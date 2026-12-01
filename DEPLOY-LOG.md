@@ -13,6 +13,8 @@
 
 | 时间 (UTC) | 事件 |
 | --- | --- |
+| 2026-12-01 13:29 | 部署文档与日志入库（提交 `df985d8`）；禁用 6 个无关工作流（Netlify/Vercel/Image/Pages/EdgeOne/Sync） |
+| 2026-12-01 13:27 | 首次全自动部署成功（v6），push → CI → Deploy 链路验证通过 |
 | 2026-12-01 13:26 | 给 fork 的 CI 加 `continue-on-error`（提交 `cca4cee`）。此前 Codecov 无 token 导致 CI 恒失败，自动部署从未生效 |
 | 2026-12-01 13:15 | 尝试 push 验证；CI `46654509894` 因 Codecov `400 Token required` 失败，定位根因 |
 | 2026-12-01 13:12 | fork `main` 从 `d3e601b`（2026-04 自定义提交）强制同步到上游 `1ce9645`；原提交备份到 `backup/fork-custom-2026-04-19` |
